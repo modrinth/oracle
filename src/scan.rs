@@ -13,7 +13,6 @@ pub const INFECTED_HASHES: &[&str] = &[
     "1a1c4dcae846866c58cc1abf71fb7f7aa4e7352a",
     "e4d55310039b965fce6756da5286b481cfb09946",
     "2f47e57a6bedc729359ffaf6f0149876008b5cc3",
-    "2f47e57a6bedc729359ffaf6f0149876008b5cc3",
 ];
 
 #[derive(Error, Debug)]
